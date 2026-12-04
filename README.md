@@ -36,14 +36,14 @@ looking for my website? go to
   wrapper for Svelte
 - [godot-jigsaw (6)](https://github.com/tristan-f-r/godot-jigsaw) - jigsaw
   example in godot
+- [guess-the-color (6)](https://github.com/tristan-f-r/guess-the-color)
+  ([homepage](https://tristan-f-r.github.io/guess-the-color/)) - guess it. by
+  name. good luck
 - [beggar-my-neighbour (5)](https://github.com/tristan-f-r/beggar-my-neighbour) -
   solving an irrelevant unsolved problem in combinatorial mathematics
 - [co-authored-by (5)](https://github.com/tristan-f-r/co-authored-by)
   ([homepage](https://tristan-f-r.github.io/co-authored-by/)) - generate
   co-authored-by descriptions & emails for authors
-- [guess-the-color (5)](https://github.com/tristan-f-r/guess-the-color)
-  ([homepage](https://tristan-f-r.github.io/guess-the-color/)) - guess it. by
-  name. good luck
 - [motion-canvas-3d (5)](https://github.com/tristan-f-r/motion-canvas-3d) -
   motion-canvas 3d integration
 - [scannable (5)](https://github.com/tristan-f-r/scannable)

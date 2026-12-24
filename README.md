@@ -66,6 +66,8 @@ looking for my website? go to
   ([homepage](https://now.js.org)) - no clutter. just js, now.
 - [licraft (3)](https://github.com/tristan-f-r/licraft) - lichess board
   implementation for minecraft.
+- [redos.deno (3)](https://github.com/tristan-f-r/redos.deno) - check for ReDoS
+  vulnerabilities in code.
 - [rotator (3)](https://github.com/tristan-f-r/rotator)
   ([homepage](https://tristan-f-r.github.io/rotator/)) - reupload of source code
   from https://gitlab.com/jonot-cyber/rotate-game
@@ -101,8 +103,6 @@ looking for my website? go to
 - [math (2)](https://github.com/tristan-f-r/math) - No description provided.
 - [MCInstall (2)](https://github.com/tristan-f-r/MCInstall) - MultiMC
   installation script for linux.
-- [redos.deno (2)](https://github.com/tristan-f-r/redos.deno) - check for ReDoS
-  vulnerabilities in code.
 - [sim (2)](https://github.com/tristan-f-r/sim)
   ([homepage](https://tristan-f-r.github.io/sim/)) - implementation of sim (the
   game)

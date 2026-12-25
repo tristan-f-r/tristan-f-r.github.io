@@ -52,6 +52,8 @@ looking for my website? go to
 - [ferret_api (4)](https://github.com/tristan-f-r/ferret_api)
   ([homepage](https://tristan-f-r.github.io/ferret_api/)) - collection of ferret
   images
+- [jsnow (4)](https://github.com/tristan-f-r/jsnow)
+  ([homepage](https://now.js.org)) - no clutter. just js, now.
 - [stun-only-rtc (4)](https://github.com/tristan-f-r/stun-only-rtc)
   ([homepage](https://tristan-f-r.github.io/stun-only-rtc/)) - WebRTC server
   demo with only a stun server
@@ -62,8 +64,6 @@ looking for my website? go to
   to Deno
 - [gitpod-deno (3)](https://github.com/tristan-f-r/gitpod-deno) - A simple
   script that adds support for deno in gitpod.
-- [jsnow (3)](https://github.com/tristan-f-r/jsnow)
-  ([homepage](https://now.js.org)) - no clutter. just js, now.
 - [licraft (3)](https://github.com/tristan-f-r/licraft) - lichess board
   implementation for minecraft.
 - [redos.deno (3)](https://github.com/tristan-f-r/redos.deno) - check for ReDoS
